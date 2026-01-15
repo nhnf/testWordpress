@@ -1,0 +1,303 @@
+@font-face {
+  font-family: 'Theme-Icon';
+  src:  url('https://nhnf.github.io/testWordpress/wp-content/themes/polor/assets/fonts/theme-icon/fonts/Theme-Icon.eot?l1i9w9');
+  src:  url('https://nhnf.github.io/testWordpress/wp-content/themes/polor/assets/fonts/theme-icon/fonts/Theme-Icon.eot?l1i9w9#iefix') format('embedded-opentype'),
+    url('https://nhnf.github.io/testWordpress/wp-content/themes/polor/assets/fonts/theme-icon/fonts/Theme-Icon.ttf?l1i9w9') format('truetype'),
+    url('https://nhnf.github.io/testWordpress/wp-content/themes/polor/assets/fonts/theme-icon/fonts/Theme-Icon.woff?l1i9w9') format('woff'),
+    url('https://nhnf.github.io/testWordpress/wp-content/themes/polor/assets/fonts/theme-icon/fonts/Theme-Icon.svg?l1i9w9#Theme-Icon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+[class^="theme-icon-"], [class*=" theme-icon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'Theme-Icon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.theme-icon-arrow-up:before {
+  content: "\e94c";
+}
+.theme-icon-sidebar:before {
+  content: "\e90c";
+}
+.theme-icon-x-twitter:before {
+  content: "\e906";
+}
+.theme-icon-arrow-top-right-2:before {
+  content: "\e95b";
+}
+.theme-icon-pencil-ruler:before {
+  content: "\e958";
+}
+.theme-icon-feather-alt:before {
+  content: "\e959";
+}
+.theme-icon-bezier-curve:before {
+  content: "\e95a";
+}
+.theme-icon-clock-2:before {
+  content: "\e957";
+}
+.theme-icon-car:before {
+  content: "\e951";
+}
+.theme-icon-pencil:before {
+  content: "\e952";
+}
+.theme-icon-users:before {
+  content: "\e953";
+}
+.theme-icon-tshirt:before {
+  content: "\e954";
+}
+.theme-icon-hamburger:before {
+  content: "\e955";
+}
+.theme-icon-camera-retro:before {
+  content: "\e956";
+}
+.theme-icon-reply:before {
+  content: "\e950";
+}
+.theme-icon-comment:before {
+  content: "\e94f";
+}
+.theme-icon-shopping-cart:before {
+  content: "\e94e";
+}
+.theme-icon-star-solid:before {
+  content: "\e94d";
+}
+.theme-icon-star-2:before {
+  content: "\e94b";
+}
+.theme-icon-double-arrow:before {
+  content: "\e94a";
+}
+.theme-icon-blog:before {
+  content: "\e947";
+}
+.theme-icon-element-3:before {
+  content: "\e948";
+}
+.theme-icon-team:before {
+  content: "\e949";
+}
+.theme-icon-star:before {
+  content: "\e946";
+}
+.theme-icon-book:before {
+  content: "\e945";
+}
+.theme-icon-microphone:before {
+  content: "\e941";
+}
+.theme-icon-hands:before {
+  content: "\e942";
+}
+.theme-icon-clock:before {
+  content: "\e943";
+}
+.theme-icon-element-2:before {
+  content: "\e944";
+}
+.theme-icon-element:before {
+  content: "\e940";
+}
+.theme-icon-user-questions:before {
+  content: "\e93f";
+}
+.theme-icon-compass:before {
+  content: "\e939";
+}
+.theme-icon-database:before {
+  content: "\e93a";
+}
+.theme-icon-chart-12:before {
+  content: "\e93b";
+}
+.theme-icon-lap-warning:before {
+  content: "\e93c";
+}
+.theme-icon-box:before {
+  content: "\e93d";
+}
+.theme-icon-notification:before {
+  content: "\e93e";
+}
+.theme-icon-light-bulb:before {
+  content: "\e938";
+}
+.theme-icon-phone-24:before {
+  content: "\e937";
+}
+.theme-icon-medal:before {
+  content: "\e936";
+}
+.theme-icon-long-arrow-left:before {
+  content: "\e934";
+}
+.theme-icon-long-arrow-right:before {
+  content: "\e935";
+}
+.theme-icon-building:before {
+  content: "\e931";
+}
+.theme-icon-coin:before {
+  content: "\e932";
+}
+.theme-icon-medical:before {
+  content: "\e933";
+}
+.theme-icon-circle:before {
+  content: "\e930";
+}
+.theme-icon-check-2:before {
+  content: "\e92f";
+}
+.theme-icon-radar:before {
+  content: "\e92b";
+}
+.theme-icon-hands-shake:before {
+  content: "\e92c";
+}
+.theme-icon-redirect:before {
+  content: "\e92d";
+}
+.theme-icon-chart-11:before {
+  content: "\e92e";
+}
+.theme-icon-pie-chart:before {
+  content: "\e92a";
+}
+.theme-icon-chart-8:before {
+  content: "\e927";
+}
+.theme-icon-chart-9:before {
+  content: "\e928";
+}
+.theme-icon-chart-10:before {
+  content: "\e929";
+}
+.theme-icon-chart-7:before {
+  content: "\e926";
+}
+.theme-icon-performance-clock:before {
+  content: "\e924";
+}
+.theme-icon-money-badge:before {
+  content: "\e925";
+}
+.theme-icon-arrow-right:before {
+  content: "\e923";
+}
+.theme-icon-bank:before {
+  content: "\e920";
+}
+.theme-icon-bag:before {
+  content: "\e921";
+}
+.theme-icon-money-bags-2:before {
+  content: "\e922";
+}
+.theme-icon-customer-support:before {
+  content: "\e91f";
+}
+.theme-icon-phone:before {
+  content: "\e91e";
+}
+.theme-icon-shake-hands:before {
+  content: "\e918";
+}
+.theme-icon-earth-globe:before {
+  content: "\e919";
+}
+.theme-icon-scales:before {
+  content: "\e91a";
+}
+.theme-icon-chart-6:before {
+  content: "\e91b";
+}
+.theme-icon-advitex-icon-1:before {
+  content: "\e91c";
+}
+.theme-icon-money-bags:before {
+  content: "\e91d";
+}
+.theme-icon-chart-3:before {
+  content: "\e915";
+}
+.theme-icon-chart-4:before {
+  content: "\e916";
+}
+.theme-icon-chart-5:before {
+  content: "\e917";
+}
+.theme-icon-check:before {
+  content: "\e914";
+}
+.theme-icon-chart-2:before {
+  content: "\e910";
+}
+.theme-icon-Frame:before {
+  content: "\e911";
+}
+.theme-icon-magnifying-glass:before {
+  content: "\e912";
+}
+.theme-icon-chart:before {
+  content: "\e913";
+}
+.theme-icon-arrow-top-right:before {
+  content: "\e90f";
+}
+.theme-icon-paperclip:before {
+  content: "\e90e";
+}
+.theme-icon-quote:before {
+  content: "\e90d";
+}
+.theme-icon-envelope:before {
+  content: "\e90b";
+}
+.theme-icon-heart-solid:before {
+  content: "\e90a";
+}
+.theme-icon-link:before {
+  content: "\e909";
+}
+.theme-icon-search:before {
+  content: "\e904";
+}
+.theme-icon-angle-left:before {
+  content: "\e901";
+}
+.theme-icon-angle-right:before {
+  content: "\e902";
+}
+.theme-icon-angle-up:before {
+  content: "\e903";
+}
+.theme-icon-angle-down:before {
+  content: "\e900";
+}
+.theme-icon-pinterest:before {
+  content: "\e908";
+}
+.theme-icon-linkedin:before {
+  content: "\e907";
+}
+.theme-icon-facebook:before {
+  content: "\e905";
+}
